@@ -1,0 +1,133 @@
+:root{
+  --coffee-900: #3E251D;
+  --coffee-700: #6B3F2F;
+  --coffee-500: #A67C52;
+  --cream: #F7EFE6;
+  --charcoal: #222222;
+  --muted: #8A8177;
+
+  --radius: 12px;
+  --container: 1100px;
+}
+
+* {box-sizing: border-box}
+html,body{height:100%}
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  color:var(--charcoal);
+  background: linear-gradient(180deg, #fff 0%, #FBF9F6 100%);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Utilities */
+.container{max-width:var(--container);margin:0 auto;padding:1.25rem}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand-name{font-family:"Poppins";font-weight:600;margin-left:.5rem;color:var(--coffee-900)}
+.logo{display:flex;align-items:center;text-decoration:none;color:inherit}
+
+/* Header */
+.site-header{position:sticky;top:0;background:rgba(255,255,255,0.9);backdrop-filter: blur(4px);z-index:50;border-bottom:1px solid rgba(0,0,0,0.03)}
+.nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+.nav a{color:var(--charcoal);text-decoration:none;padding:.5rem .75rem;border-radius:8px}
+.nav a:hover{background:rgba(66,33,15,0.04)}
+.header-cta{display:flex;align-items:center;gap:.5rem}
+.btn{border:0;padding:.6rem 1rem;border-radius:10px;font-weight:600;cursor:pointer}
+.btn-primary{background:var(--coffee-700);color:white}
+.btn-outline{background:transparent;border:1px solid var(--coffee-500);color:var(--coffee-900)}
+.btn-ghost{background:transparent;color:var(--coffee-900);padding:.6rem}
+.nav-toggle{display:none;background:transparent;border:0;font-size:1.25rem;padding:.3rem}
+
+/* Hero */
+.hero{padding:3rem 0}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:center}
+.hero-content h1{font-family:"Poppins";font-size:2rem;margin:0;color:var(--coffee-900)}
+.lead{margin-top:.5rem;color:var(--muted)}
+.hero-actions{margin-top:1rem;display:flex;gap:.75rem}
+.hero-features{display:flex;gap:1rem;margin-top:1rem;list-style:none;padding:0;color:var(--muted)}
+.coffee-svg{width:100%;max-width:320px;height:auto;display:block;border-radius:16px;box-shadow:0 8px 20px rgba(66,33,15,0.08);}
+
+/* sections */
+.section{padding:2rem 0}
+.section-header h2{margin:0;font-family:"Poppins";color:var(--coffee-900)}
+.section-header .muted{color:var(--muted);margin-top:.25rem}
+
+/* CATEGORY grid */
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.cat-card{background:linear-gradient(180deg,#fff,#FBF9F6);border-radius:12px;padding:1rem;display:flex;flex-direction:column;gap:.6rem;align-items:flex-start;box-shadow:0 6px 18px rgba(66,33,15,0.04)}
+.cat-card .cat-badge{display:inline-block;padding:.4rem .6rem;border-radius:999px;font-weight:700;background:linear-gradient(90deg,var(--coffee-500),var(--coffee-700));color:white;font-size:.85rem}
+.cat-card p{margin:0;color:var(--muted);margin-top:.4rem;font-size:.92rem}
+
+/* products grid */
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.card{background:white;border-radius:12px;padding:1rem;box-shadow:0 8px 20px rgba(66,33,15,0.04);display:flex;flex-direction:column;gap:.75rem}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.card h4{margin:0;font-family:"Poppins";font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .price{font-weight:700;color:var(--coffee-700)}
+
+/* Promo */
+.promo{background:linear-gradient(90deg,var(--coffee-500),var(--coffee-700));color:white;padding:1rem;border-radius:12px;margin:2rem 0}
+.promo-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+
+/* Locator */
+.locator-grid{display:grid;grid-template-columns:360px 1fr;gap:1rem}
+.locator-form input{width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(0,0,0,0.08);margin-top:.5rem}
+.store-list{list-style:none;padding:0;margin-top:1rem}
+.store-list li{padding:.6rem;border-bottom:1px dashed rgba(0,0,0,0.04)}
+
+/* About & Career grids */
+.about-grid{display:grid;grid-template-columns:1fr 480px;gap:1rem;align-items:center}
+.about-image{height:260px;border-radius:12px;background-size:cover;background-position:center;box-shadow:0 8px 20px rgba(66,33,15,0.06);}
+
+/* About image via SVG data-URI */
+.about-image{
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360'><rect width='600' height='360' fill='%23A67C52'/><g fill='white' font-family='Poppins'><text x='50%' y='48%' font-size='48' text-anchor='middle' dominant-baseline='middle'>Kopi Kenangan</text><text x='50%' y='62%' font-size='20' text-anchor='middle' dominant-baseline='middle'>Tentang Kami</text></g></svg>");
+}
+
+/* Career */
+.career-grid{display:grid;grid-template-columns:1fr 420px;gap:1rem;align-items:center}
+.career-image{height:220px;border-radius:12px;background-size:cover;background-position:center;box-shadow:0 8px 20px rgba(66,33,15,0.06);}
+
+/* Career image via SVG data-URI */
+.career-image{
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360'><rect width='600' height='360' fill='%236B3F2F'/><g fill='white' font-family='Poppins'><text x='50%' y='55%' font-size='36' text-anchor='middle' dominant-baseline='middle'>Karir</text></g></svg>");
+}
+
+/* Footer */
+.site-footer{background:#fff;padding:2rem 0;border-top:1px solid rgba(0,0,0,0.03)}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem}
+.footer-links{list-style:none;padding:0}
+.small{font-size:.85rem}
+.socials{display:flex;gap:1rem;align-items:center}
+.social{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(107,63,47,0.1);color:var(--coffee-700);text-decoration:none;transition:all 0.3s ease;flex-shrink:0}
+.social:hover{background:var(--coffee-700);color:white;transform:scale(1.1)}
+.social svg{width:20px;height:20px}
+
+/* modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);z-index:100}
+.modal[aria-hidden="false"]{display:flex}
+.modal-dialog{background:white;padding:1.25rem;border-radius:12px;min-width:300px;max-width:420px;position:relative}
+.modal-close{position:absolute;right:.6rem;top:.4rem;border:0;background:transparent;font-size:1rem}
+
+/* Responsive */
+@media (max-width:1100px){
+  .category-grid{grid-template-columns:repeat(3,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .career-grid{grid-template-columns:1fr}
+  .products-grid{grid-template-columns:repeat(2,1fr)}
+  .locator-grid{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  .header-inner{gap:.5rem}
+  .nav{display:none}
+  .nav-toggle{display:inline-block}
+  .hero-grid{grid-template-columns:1fr;row-gap:1rem}
+  .products-grid{grid-template-columns:1fr}
+  .category-grid{grid-template-columns:1fr 1fr}
+  .btn{padding:.5rem .75rem}
+  .header-cta .btn-outline{display:none}
+}
+.sr-only{position:absolute!important;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}

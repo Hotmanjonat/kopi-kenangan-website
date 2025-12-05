@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kopi Kenangan — Home</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="description" content="Kopi Kenangan — website demo UI/UX. Pesan kopi favoritmu dengan mudah.">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden><rect width="24" height="24" rx="6" fill="#6B3F2F"/><text x="50%" y="58%" font-size="12" text-anchor="middle" fill="#fff" font-family="Poppins">KK</text></svg>
+        <span class="brand-name">Kopi Kenangan</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#promo">Promo</a></li>
+          <li><a href="#locator">Lokasi</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#career">Career</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-outline" href="#menu">Menu</a>
+        <button class="btn btn-primary" id="orderNow">Order Now</button>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 id="hero-heading">Rasakan Kenangan dalam Setiap Tegukan</h1>
+          <p class="lead">Kopi sehari-hari dengan cita rasa spesial — diseduh dari biji pilihan dan dipersembahkan dengan penuh kasih.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Pesan Sekarang</a>
+            <a class="btn btn-ghost" href="#locator">Cari Gerai</a>
+          </div>
+
+          <ul class="hero-features">
+            <li>Grab & Go</li>
+            <li>Biji Pilihan Lokal</li>
+            <li>Promo Harian</li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <!-- Simple inline SVG coffee cup -->
+          <svg viewBox="0 0 200 200" class="coffee-svg" role="img" aria-label="Ilustrasi cangkir kopi">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#A67C52"/>
+                <stop offset="1" stop-color="#6B3F2F"/>
+              </linearGradient>
+            </defs>
+            <rect width="200" height="200" rx="20" fill="#F7EFE6"/>
+            <g transform="translate(20,30)">
+              <ellipse cx="80" cy="120" rx="55" ry="12" fill="#E9E0D6"/>
+              <rect x="30" y="30" width="100" height="70" rx="16" fill="url(#g1)"/>
+              <ellipse cx="80" cy="30" rx="40" ry="12" fill="#F7EFE6"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <h2>Menu & Kategori</h2>
+          <p class="muted">Eksplorasi seri kopi dan pilihan rasa kami.</p>
+        </div>
+
+        <div class="category-grid" id="categories">
+          <!-- category cards rendered by JS -->
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="section-header">
+          <h2>Menu Unggulan</h2>
+          <p class="muted">Pilih kopi favoritmu — dibuat segar setiap hari.</p>
+        </div>
+
+        <div class="products-grid" id="products">
+          <!-- Product cards inserted by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo -->
+    <section class="promo" id="promo">
+      <div class="container promo-inner">
+        <div>
+          <h3>Promo Spesial Minggu Ini</h3>
+          <p>Dapatkan diskon 15% untuk semua Iced Latte setiap hari Senin & Kamis.</p>
+        </div>
+        <div>
+          <a class="btn btn-outline" href="#menu">Lihat Semua Promo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Locator -->
+    <section class="section" id="locator">
+      <div class="container">
+        <div class="section-header">
+          <h2>Temukan Gerai Terdekat</h2>
+          <p class="muted">Masukkan kota atau pilih dari daftar untuk melihat lokasi di peta.</p>
+        </div>
+
+        <div class="locator-grid">
+          <div class="locator-form">
+            <label for="searchCity" class="sr-only">Cari Kota</label>
+            <input id="searchCity" placeholder="Cari kota (misal: Jakarta, Bandung)" />
+            <button id="searchBtn" class="btn btn-primary">Cari</button>
+
+            <ul id="storeList" class="store-list">
+              <!-- stores inserted by JS -->
+            </ul>
+          </div>
+
+          <div class="locator-map">
+            <div class="map-placeholder">
+              <p>Map placeholder — klik tombol lokasi untuk membuka di Google Maps.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-image" aria-hidden="true"></div>
+        <div class="about-content">
+          <h2>Tentang Kopi Kenangan</h2>
+          <p>Kopi Kenangan adalah tempat berkumpulnya rasa dan kenangan. Kami memilih biji kopi lokal terbaik, dipanggang dan diseduh untuk menghadirkan cita rasa yang konsisten di setiap cangkir. Misi kami adalah membuat kopi berkualitas mudah diakses oleh semua orang.</p>
+          <ul>
+            <li>Visi: Menjadi teman setia dalam setiap momen kopi Anda</li>
+            <li>Misi: Menyajikan kopi berkualitas dengan layanan cepat</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career -->
+    <section class="section career-section" id="career">
+      <div class="container career-grid">
+        <div class="career-content">
+          <h2>Karir di Kopi Kenangan</h2>
+          <p>Kami membuka kesempatan bagi individu yang bersemangat, ramah, dan ingin tumbuh bersama kami. Posisi tersedia untuk Barista, Store Crew, hingga tim operasional dan marketing.</p>
+          <a class="btn btn-primary" href="#" id="applyBtn">Lihat Lowongan & Lamar</a>
+        </div>
+        <div class="career-image" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Kopi Kenangan</h4>
+        <p class="muted">Rasa terbaik, kenangan tak terlupakan.</p>
+        <p class="muted small">Jl. Contoh No.12, Jakarta • (021) 123-4567</p>
+      </div>
+
+      <div>
+        <h5>Link</h5>
+        <ul class="footer-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#promo">Promo</a></li>
+          <li><a href="#locator">Lokasi</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#career">Career</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Ikuti Kami</h5>
+        <div class="socials">
+          <a aria-label="Instagram" href="#" class="social">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 6.63 5.37 12 12 12s12-5.37 12-12S18.63 0 12 0zm3.6 7.8h-1.32c-.72 0-.84.3-.84 1.08v1.44h2.52l-.36 2.4h-2.16V20h-2.4v-7.44h-2v-2.4h2V8.88c0-2.04 1.26-3.24 3.24-3.24.92 0 1.72.08 1.95.12v2.04z"/>
+            </svg>
+          </a>
+          <a aria-label="Facebook" href="#" class="social">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small>© <span id="year"></span> Kopi Kenangan — Demo UI/UX</small>
+    </div>
+  </footer>
+
+  <!-- Modal (Order) -->
+  <div id="orderModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">✕</button>
+      <h3>Pesan Sekarang</h3>
+      <p id="modalProductName">Produk</p>
+      <div class="modal-actions">
+        <button id="confirmOrder" class="btn btn-primary">Konfirmasi Pesanan</button>
+        <button id="cancelOrder" class="btn btn-outline">Batal</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
